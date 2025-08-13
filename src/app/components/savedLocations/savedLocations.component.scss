@@ -1,0 +1,17 @@
+mat-card {
+  margin: 20px;
+}
+
+mat-list-item {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.location-text{
+    margin-bottom: 10px;
+}
+
+.location-button{
+    font-size: 16px;
+}

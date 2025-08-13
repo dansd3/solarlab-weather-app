@@ -1,0 +1,10 @@
+<mat-card>
+  <h3>Saved Locations</h3>
+  <mat-list>
+    <mat-list-item *ngFor="let location of savedLocations">
+      <span (click)="selectLocation(location)">{{location}}</span>
+      <button mat-icon-button (click)="removeLocation(location)" class="location-button">X</button>
+    </mat-list-item>
+  </mat-list>
+  <div *ngIf="savedLocations.length === 0" class="location-text">No saved locations yet.</div>
+</mat-card>

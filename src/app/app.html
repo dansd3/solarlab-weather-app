@@ -1,0 +1,5 @@
+<div class="container">
+  <h1>Weather App</h1>
+  <app-saved-locations (locationSelected)="onLocationSelected($event)" [triggerUpdate]="triggerUpdate"></app-saved-locations>
+  <app-weather-search [selectedLocation]="selectedLocation" (locationSaved)="onLocationSaved()"></app-weather-search>
+</div>

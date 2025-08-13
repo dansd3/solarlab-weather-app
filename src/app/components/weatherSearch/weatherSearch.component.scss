@@ -1,0 +1,42 @@
+mat-card {
+  margin: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+form {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+}
+
+mat-form-field {
+  flex: 1;
+  max-width: 400px;
+}
+
+button[mat-raised-button] {
+  min-width: 120px;
+}
+
+.weather-error {
+  color: red;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.weather-loading {
+  color: blue;
+  margin-top: 10px;
+  text-align: center;
+}
+
+::ng-deep .mat-mdc-form-field-subscript-wrapper::before {
+  content: none !important;
+  height: 0 !important;
+}
